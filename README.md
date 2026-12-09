@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-b45309?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/handlevaultofficial)
 
-> Double-wheel pacing and workflow dial for **Client Services, Field Operations & SLA Delivery** — plan and pace client onboarding, dispatch & field service runs, SLA response/escalation buffers, and post-service handoff reviews from a single local-first interface.
+> Double-wheel pacing and workflow dial for **Hospitality, Food Service & Tourism** — plan and pace event & booking prep, mise-en-place & stock checks, live service windows, and post-event wraps from a single local-first interface.
 
 ## 🌐 Open Live View
 
@@ -34,21 +34,21 @@
 
 ## How the Double-Wheel Dial Works
 
-1. **Outer Stage Dial** — Drag the outer wheel (or use arrow keys, `-1 Day` / `+1 Day` buttons, or the date input) to shift your target anchor date (`15°` per day).
-2. **Inner Checkpoint & Buffer Ring** — Displays live calculated checkpoint dates around the dial and lets you drag the inner ring to flex your **SLA, Dispatch & Escalation Buffer** (`-7d` to `+14d`).
-3. **Center Tap Hub** — Shows the active mode, anchor date, and readout; tap the hub to step forward `+1` day.
-4. **Copyable Service Brief** — Formats dated checkpoints into a ready-to-paste summary for client updates, ticket notes, or dispatch logs.
+1. **Outer Stage Dial** — Drag the outer wheel (or use arrow keys, `-1 Day` / `+1 Day` buttons, or the date input) to shift your target booking, event, or service date (`15°` per day).
+2. **Inner Checkpoint & Buffer Ring** — Displays live calculated checkpoint dates around the dial and lets you drag the inner ring to flex your **Prep, Turnaround & Service Buffer** (`-7d` to `+14d`).
+3. **Center Tap Hub** — Shows the active hospitality mode, anchor date, and readout; tap the hub to step forward `+1` day.
+4. **Copyable Shift & Event Brief** — Formats dated checkpoints into a ready-to-paste summary for BEOs (Banquet Event Orders), kitchen prep sheets, tour rosters, or shift handovers.
 
 ---
 
 ## Workflow Modes & Checkpoint Profiles
 
-| Mode | Sub-Profiles | Default Anchor | Computed Checkpoints |
-| :--- | :--- | :--- | :--- |
-| **01 Intake & Scope** | `Client Onboarding` · `Work Order Prep` | Today `+5d` | Ticket & Scope Intake · Parts / Access Check · Schedule Lock · Service Kickoff |
-| **02 Field & Delivery** | `On-Site Dispatch` · `Remote Sprint` | Today `+7d` | Dispatch & Prep · Active Service Window · Mid-Run Check-In · Delivery Target |
-| **03 SLA & Escalation** | `Priority SLA` · `Complex Repair` | Today `+3d` | Triage & Diagnosis · Escalation Buffer · QA & Verification · SLA Resolution |
-| **04 Sign-Off & Review** | `Client Handover` · `Account Retro` | Today `+7d` | Completion Log · Client Walkthrough · Follow-Up & Feedback · Case Closed |
+| Mode | Pacing Focus | Computed Checkpoints |
+| :--- | :--- | :--- |
+| **01 Event & Booking Prep** | Guest counts, menus, itineraries & venue setup | Reservation & Guest Lock · Menu / Itinerary Finalize · Vendor & Seating Prep · Event / Arrival Target |
+| **02 Mise-en-Place & Stock Check** | Par levels, ingredient prep & station readiness | Par & Inventory Count · Market / Supplier Order · Prep & Mise-en-Place · Line & Station Ready |
+| **03 Service Window** | Peak service, banquet execution & guest flow | Pre-Shift Briefing · Doors / Seating Open · Peak Service Check · Last Call & Service Close |
+| **04 Post-Event Wrap** | Breakdown, waste/cost log & guest follow-up | Teardown & Reset · Inventory & Waste Log · Guest Follow-Up & Notes · Post-Event Wrap Complete |
 
 ---
 
@@ -56,7 +56,7 @@
 
 - **Zero-Backend, Local-First:** All state, dial positions, buffer offsets, and preferences stay local in your browser (`localStorage`).
 - **Self-Contained Static App:** `index.html` runs directly in modern browsers or over GitHub Pages with no Node.js or build step required.
-- **PWA Ready:** Includes `manifest.json` and app icons (`152x152`, `192x192`, `512x512`) for home-screen installation where supported.
+- **PWA Ready:** Includes `manifest.json` and app icons (`152x152`, `192x192`, `512x512`) for home-screen installation on kitchen, front-desk, or coordinator devices.
 
 ---
 
@@ -81,9 +81,9 @@ serviceDial/
 ├── assets/
 │   └── servicedial.svg              # Hero banner graphic
 ├── .nojekyll                        # Serves static files on GitHub Pages without Jekyll
-├── icon-152.png                     # PWA touch icon (152x152)
-├── icon-192.png                     # PWA home screen icon (192x192)
-├── icon-512.png                     # PWA splash/maskable icon (512x512)
+├── icon-152.png                     # PWA icon (152x152)
+├── icon-192.png                     # PWA icon (192x192)
+├── icon-512.png                     # PWA icon (512x512)
 ├── index.html                       # Self-contained serviceDial application
 ├── LICENSE                          # MIT License
 ├── manifest.json                    # Web App Manifest configuration
@@ -95,4 +95,3 @@ Icon or manifest not showing: Hard-refresh (Ctrl+F5 or Cmd+Shift+R) and check Ap
 License & Support
 Copyright & License: © 2026 HandleVault. Released under the MIT License.
 Support: Support HandleVault tools on Ko-fi (see also .github/FUNDING.yml).
-
